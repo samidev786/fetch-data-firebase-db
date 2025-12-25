@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <style>
+      /* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #e5e7eb;
+}
+
+/* Dashboard Card */
+.container {
+  background: #020617;
+  padding: 30px 35px;
+  width: 100%;
+  max-width: 450px;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #38bdf8;
+}
+
+/* User Info */
+h2 {
+  background: #020617;
+  border: 1px solid #1e293b;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: #e5e7eb;
+}
+
+    </style>
+</head>
+<body>
+<h1>Welcome</h1>
+  <h2 id="name"></h2>
+  <h2 id="age"></h2>
+  <h2 id="email"></h2>
+  <h2 id="password"></h2>
+  <h2 id="number"></h2>
+<script src="https://www.gstatic.com/firebasejs/12.7.0/firebase-app-compat.js"></script>
+<!-- for authentication features  -->
+<script src="https://www.gstatic.com/firebasejs/12.7.0/firebase-auth-compat.js"></script> 
+<!-- for database features  -->
+<script src="https://www.gstatic.com/firebasejs/12.7.0/firebase-database-compat.js"></script>
+<script>
+     const firebaseConfig = {
+    apiKey: "AIzaSyBI7tY6wUWsyUbFCdKpBHKBUyrJreLyehU",
+    authDomain: "fir-project-3-be8b1.firebaseapp.com",
+    projectId: "fir-project-3-be8b1",
+    storageBucket: "fir-project-3-be8b1.firebasestorage.app",
+    messagingSenderId: "314705107846",
+    appId: "1:314705107846:web:8a5722ab8fba7e756cea07"
+  };
+
+
+//   connecting local and firebase project 
+  firebase.initializeApp(firebaseConfig); 
+
+// . we created an app in firebase project and firebase returns a app object as
+//   an identity card when we initialize app into our local project
+//   then firebase finds the id card of our app and found it in our firebase project thus our local project and
+//   firebase project get connected
+</script>
+<script src="./dahboard.js"></script>
+</body>
+</html>
